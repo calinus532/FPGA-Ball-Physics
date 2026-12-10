@@ -2,57 +2,37 @@ module color_generator (
 		input clk,
 		input arst,
 		input ena,
-		output reg [23:0] color
+		output reg [11:0] color
 	);
 
 	localparam RED=0, YELLOW=1, GREEN=2, CYAN=3, BLUE=4, MAGENTA=5;
-	logic [2:0] state, next_state;
-	
-	always @(*) state <= next_state;
+	logic [2:0] state;
 		
 	always @(posedge clk, posedge arst) begin
-		if(arst) begin next_state<=RED; color<=24'hFF0000; end
+		if(arst) begin state<=RED; color<=12'hF00; end
 		else if(ena) begin
 			case (state)
 				RED: 
-					if((color[15:8]+1)==8'd255) begin
-						color[15:8] <= 8'd255;
-						next_state<=YELLOW;
-					end
-					else color[15:8] <= color[15:8]+8'd2;
+					if((color[7:4])==4'd15) state<=YELLOW;
+					else color[7:4] <= color[7:4]+4'd1;
 				YELLOW: 
-					if((color[23:16]-1)==8'd0) begin
-						color[23:16] <= 8'd0;
-						next_state<=GREEN;
-					end
-					else color[23:16] <= color[23:16]-8'd2;
+					if((color[11:8])==4'd0) state<=GREEN;
+					else color[11:8] <= color[11:8]-4'd1;
 				GREEN: 
-					if((color[7:0]+1)==8'd255) begin
-						color[7:0] <= 8'd255;
-						next_state<=CYAN;
-					end
-					else color[7:0] <= color[7:0]+8'd2;
+					if((color[3:0])==4'd15) state<=CYAN;
+					else color[3:0] <= color[3:0]+4'd1;
 				CYAN: 
-					if((color[15:8]-1)==8'd0) begin
-						color[15:8] <= 8'd0;
-						next_state<=BLUE;
-					end
-					else color[15:8] <= color[15:8]-8'd2;
+					if((color[7:4])==4'd0) state<=BLUE;
+					else color[7:4] <= color[7:4]-4'd1;
 				BLUE: 
-					if((color[23:16]+1)==8'd255) begin
-						color[23:16] <= 8'd255;
-						next_state<=MAGENTA;
-					end
-					else color[23:16] <= color[23:16]+8'd2;
+					if((color[11:8])==4'd15) state<=MAGENTA;
+					else color[11:8] <= color[11:8]+4'd1;
 				MAGENTA: 
-					if((color[7:0]-1)==8'd0) begin
-						color[7:0] <= 8'd0;
-						next_state<=RED;
-					end
-					else color[7:0] <= color[7:0]-8'd2;
+					if((color[3:0])==4'd0) state<=RED;
+					else color[3:0] <= color[3:0]-4'd1;
 				default: begin
 				    state <= RED;
-				    color <= 24'hFF0000;
+				    color <= 12'hF00;
 				end		
 			endcase
 		end

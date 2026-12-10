@@ -9,16 +9,16 @@ module vga_controller (
 		output logic [9:0] pixelY
 	);
 	
-	localparam H_DISPLAY    = 8;//640;
-	localparam H_FRONT_PORCH = 2;//16;
-	localparam H_SYNC_PULSE  = 2;//96;
-	localparam H_BACK_PORCH  = 2;//48;
+	localparam H_DISPLAY    = 640;
+	localparam H_FRONT_PORCH = 16;
+	localparam H_SYNC_PULSE  = 96;
+	localparam H_BACK_PORCH  = 48;
 	localparam H_TOTAL       = H_DISPLAY+H_FRONT_PORCH+H_SYNC_PULSE+H_BACK_PORCH;
 	
-	localparam V_DISPLAY    = 4;//480;
-	localparam V_FRONT_PORCH = 1;//10;
-	localparam V_SYNC_PULSE  = 1;//2;
-	localparam V_BACK_PORCH  = 1;//33;
+	localparam V_DISPLAY    = 480;
+	localparam V_FRONT_PORCH = 10;
+	localparam V_SYNC_PULSE  = 2;
+	localparam V_BACK_PORCH  = 33;
 	localparam V_TOTAL       = V_DISPLAY+V_FRONT_PORCH+V_SYNC_PULSE+V_BACK_PORCH;
 
 	logic ena;

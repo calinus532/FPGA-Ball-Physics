@@ -1,0 +1,1785 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Thu Dec 10 01:51:16 2026
+# Process ID         : 15352
+# Current directory  : D:/FPGA-Ball-Physics/implementation/implementation.runs/synth_1
+# Command line       : vivado.exe -log FPGA_Ball_Physics.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source FPGA_Ball_Physics.tcl
+# Log file           : D:/FPGA-Ball-Physics/implementation/implementation.runs/synth_1/FPGA_Ball_Physics.vds
+# Journal file       : D:/FPGA-Ball-Physics/implementation/implementation.runs/synth_1\vivado.jou
+# Running On         : AvionEpik
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26300
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13620H
+# CPU Frequency      : 2918 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 16
+# Host memory        : 16868 MB
+# Swap memory        : 16868 MB
+# Total Virtual      : 33737 MB
+# Available Virtual  : 11886 MB
+#-----------------------------------------------------------
+source FPGA_Ball_Physics.tcl -notrace
+create_project: Time (s): cpu = 00:00:12 ; elapsed = 00:00:11 . Memory (MB): peak = 529.469 ; gain = 221.188
+Command: read_checkpoint -auto_incremental -incremental D:/FPGA-Ball-Physics/implementation/implementation.srcs/utils_1/imports/synth_1/FPGA_Ball_Physics.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from D:/FPGA-Ball-Physics/implementation/implementation.srcs/utils_1/imports/synth_1/FPGA_Ball_Physics.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top FPGA_Ball_Physics -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 7844
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1263.676 ; gain = 542.602
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'FPGA_Ball_Physics' [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/top_module.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'ball_manager' [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:1]
+	Parameter maxCount bound to: 40 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'random_generator' [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/random_generator.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'random_generator' (0#1) [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/random_generator.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'color_generator' [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/color_generator.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'color_generator' (0#1) [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/color_generator.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'physics_engine' [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/physics_engine.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'physics_engine' (0#1) [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/physics_engine.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'bounds_detector' [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/bounds_detector.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'bounds_detector' (0#1) [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/bounds_detector.sv:1]
+INFO: [Synth 8-226] default block is never used [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:108]
+INFO: [Synth 8-6155] done synthesizing module 'ball_manager' (0#1) [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'vga_controller' [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/graphics/vga_controller.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'vga_controller' (0#1) [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/graphics/vga_controller.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'ball_renderer' [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/graphics/ball_renderer.sv:1]
+	Parameter maxCount bound to: 40 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'ball_renderer' (0#1) [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/graphics/ball_renderer.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'FPGA_Ball_Physics' (0#1) [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/top_module.sv:1]
+WARNING: [Synth 8-7137] Register X_reg[39] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[38] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[37] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[36] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[35] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[34] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[33] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[32] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[31] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[30] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[29] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[28] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[27] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[26] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[25] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[24] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[23] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[22] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[21] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[20] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[19] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[18] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[17] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[16] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[15] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[14] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[13] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[12] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[11] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[10] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[9] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[8] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[7] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[6] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[5] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[4] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[3] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[2] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[1] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register X_reg[0] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:54]
+WARNING: [Synth 8-7137] Register Y_reg[39] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[38] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[37] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[36] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[35] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[34] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[33] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[32] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[31] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[30] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[29] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[28] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[27] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[26] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[25] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[24] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[23] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[22] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[21] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[20] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[19] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[18] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[17] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[16] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[15] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[14] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[13] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[12] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[11] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[10] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[9] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[8] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[7] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[6] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[5] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[4] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[3] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[2] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[1] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register Y_reg[0] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:55]
+WARNING: [Synth 8-7137] Register VX_reg[39] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:56]
+WARNING: [Synth 8-7137] Register VX_reg[38] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:56]
+WARNING: [Synth 8-7137] Register VX_reg[37] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:56]
+WARNING: [Synth 8-7137] Register VX_reg[36] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:56]
+WARNING: [Synth 8-7137] Register VX_reg[35] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:56]
+WARNING: [Synth 8-7137] Register VX_reg[34] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:56]
+WARNING: [Synth 8-7137] Register VX_reg[33] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:56]
+WARNING: [Synth 8-7137] Register VX_reg[32] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:56]
+WARNING: [Synth 8-7137] Register VX_reg[31] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:56]
+WARNING: [Synth 8-7137] Register VX_reg[30] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:56]
+WARNING: [Synth 8-7137] Register VX_reg[29] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:56]
+WARNING: [Synth 8-7137] Register VX_reg[28] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:56]
+WARNING: [Synth 8-7137] Register VX_reg[27] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:56]
+WARNING: [Synth 8-7137] Register VX_reg[26] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:56]
+WARNING: [Synth 8-7137] Register VX_reg[25] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:56]
+WARNING: [Synth 8-7137] Register VX_reg[24] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:56]
+WARNING: [Synth 8-7137] Register VX_reg[23] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:56]
+WARNING: [Synth 8-7137] Register VX_reg[22] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:56]
+WARNING: [Synth 8-7137] Register VX_reg[21] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:56]
+WARNING: [Synth 8-7137] Register VX_reg[20] in module ball_manager has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv:56]
+INFO: [Common 17-14] Message 'Synth 8-7137' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+WARNING: [Synth 8-7129] Port Bounce[9] in module ball_manager is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Bounce[8] in module ball_manager is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Bounce[7] in module ball_manager is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Bounce[6] in module ball_manager is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Bounce[5] in module ball_manager is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Bounce[4] in module ball_manager is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Bounce[3] in module ball_manager is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Bounce[2] in module ball_manager is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Bounce[1] in module ball_manager is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Bounce[0] in module ball_manager is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1437.965 ; gain = 716.891
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 1437.965 ; gain = 716.891
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 1437.965 ; gain = 716.891
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.152 . Memory (MB): peak = 1437.965 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/constraints/Basys-3-Master.xdc]
+Finished Parsing XDC File [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/constraints/Basys-3-Master.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/constraints/Basys-3-Master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/FPGA_Ball_Physics_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/FPGA_Ball_Physics_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1513.883 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.082 . Memory (MB): peak = 1513.883 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:24 ; elapsed = 00:00:29 . Memory (MB): peak = 1513.883 ; gain = 792.809
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:24 ; elapsed = 00:00:29 . Memory (MB): peak = 1513.883 ; gain = 792.809
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:24 ; elapsed = 00:00:29 . Memory (MB): peak = 1513.883 ; gain = 792.809
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'color_generator'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'physics_engine'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                     RED |                              000 |                              000
+                  YELLOW |                              001 |                              001
+                   GREEN |                              010 |                              010
+                    CYAN |                              011 |                              011
+                    BLUE |                              100 |                              100
+                 MAGENTA |                              101 |                              101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'color_generator'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  S_IDLE |                          0000001 |                              000
+                S_MULT_X |                          0000010 |                              001
+                 S_DIV_X |                          0000100 |                              010
+                S_MULT_Y |                          0001000 |                              011
+                 S_DIV_Y |                          0010000 |                              100
+                   S_POS |                          0100000 |                              101
+                  S_DONE |                          1000000 |                              110
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'physics_engine'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:29 ; elapsed = 00:00:35 . Memory (MB): peak = 1513.883 ; gain = 792.809
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   43 Bit       Adders := 40    
+	   2 Input   32 Bit       Adders := 1     
+	   2 Input   26 Bit       Adders := 1     
+	   2 Input   21 Bit       Adders := 81    
+	   3 Input   20 Bit       Adders := 1     
+	   2 Input   20 Bit       Adders := 1     
+	   4 Input   20 Bit       Adders := 1     
+	   2 Input   19 Bit       Adders := 1     
+	   3 Input   19 Bit       Adders := 1     
+	   4 Input   19 Bit       Adders := 1     
+	   2 Input   15 Bit       Adders := 6     
+	   2 Input   10 Bit       Adders := 3     
+	   2 Input    4 Bit       Adders := 6     
+	   2 Input    2 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	               26 Bit    Registers := 1     
+	               21 Bit    Registers := 1     
+	               20 Bit    Registers := 43    
+	               19 Bit    Registers := 41    
+	               15 Bit    Registers := 86    
+	               12 Bit    Registers := 41    
+	               10 Bit    Registers := 3     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 3     
++---Muxes : 
+	   7 Input   26 Bit        Muxes := 1     
+	   2 Input   26 Bit        Muxes := 1     
+	   2 Input   21 Bit        Muxes := 83    
+	   2 Input   20 Bit        Muxes := 4     
+	   4 Input   20 Bit        Muxes := 1     
+	   2 Input   19 Bit        Muxes := 2     
+	   4 Input   19 Bit        Muxes := 1     
+	   2 Input   15 Bit        Muxes := 11    
+	   4 Input   15 Bit        Muxes := 2     
+	   6 Input   12 Bit        Muxes := 2     
+	   2 Input   12 Bit        Muxes := 82    
+	   2 Input   10 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 6     
+	   6 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 3     
+	   6 Input    2 Bit        Muxes := 1     
+	   5 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 16    
+	   6 Input    1 Bit        Muxes := 1     
+	   7 Input    1 Bit        Muxes := 2     
+	   4 Input    1 Bit        Muxes := 124   
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP p_2_out, operation Mode is: (C or 0)+A*B.
+DSP Report: operator p_1_out is absorbed into DSP p_2_out.
+DSP Report: operator p_0_out is absorbed into DSP p_2_out.
+DSP Report: Generating DSP radius, operation Mode is: A*(B:0x1f4).
+DSP Report: operator radius is absorbed into DSP radius.
+DSP Report: Generating DSP radius, operation Mode is: A*(B:0x1f4).
+DSP Report: operator radius is absorbed into DSP radius.
+DSP Report: Generating DSP radius, operation Mode is: A*(B:0x1f4).
+DSP Report: operator radius is absorbed into DSP radius.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP radius_squared, operation Mode is: A*B.
+DSP Report: operator radius_squared is absorbed into DSP radius_squared.
+DSP Report: operator radius_squared is absorbed into DSP radius_squared.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelY_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB6, operation Mode is: -C+A*(B:0x3e8)+1-1.
+DSP Report: operator ORGB6 is absorbed into DSP ORGB6.
+DSP Report: operator pixelX_scaled is absorbed into DSP ORGB6.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is: A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+WARNING: [Synth 8-7129] Port Bounce[9] in module ball_manager is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Bounce[8] in module ball_manager is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Bounce[7] in module ball_manager is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Bounce[6] in module ball_manager is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Bounce[5] in module ball_manager is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Bounce[4] in module ball_manager is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Bounce[3] in module ball_manager is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Bounce[2] in module ball_manager is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Bounce[1] in module ball_manager is either unconnected or has no load
+WARNING: [Synth 8-7129] Port Bounce[0] in module ball_manager is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:37 ; elapsed = 00:02:05 . Memory (MB): peak = 1873.906 ; gain = 1152.832
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3323] Resources of type DSP have been overutilized. Used = 165, Available = 90. Use report_utilization command for details.
+ Sort Area is  p_2_out_0 : 0 0 : 1981 1981 : Used 1 time 100
+ Sort Area is  ORGB3_10 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_11 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_14 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_15 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_18 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_19 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_1c : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_1d : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_20 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_21 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_24 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_25 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_28 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_29 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_2c : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_2d : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_30 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_31 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_34 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_35 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_38 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_39 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_3c : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_3d : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_40 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_41 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_44 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_45 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_48 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_49 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_4c : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_4d : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_50 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_51 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_54 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_55 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_58 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_59 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_5c : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_5d : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_60 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_61 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_64 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_65 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_68 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_69 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_6c : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_6d : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_70 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_71 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_74 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_75 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_78 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_79 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_7c : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_7d : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_80 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_81 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_84 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_85 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_88 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_89 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_8c : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_8d : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_9 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_90 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_91 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_94 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_95 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_98 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_99 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_9c : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_9d : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_a0 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_a1 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_a4 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_a5 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_a8 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_a9 : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  ORGB3_b : 0 0 : 2982 2982 : Used 1 time 0
+ Sort Area is  radius_squared_c : 0 0 : 2916 2916 : Used 1 time 0
+ Sort Area is  ORGB6_12 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_13 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_16 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_17 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_1a : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_1b : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_1e : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_1f : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_22 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_23 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_26 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_27 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_2a : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_2b : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_2e : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_2f : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_32 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_33 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_36 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_37 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_3a : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_3b : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_3e : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_3f : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_42 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_43 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_46 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_47 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_4a : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_4b : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_4e : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_4f : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_5 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_52 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_53 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_56 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_57 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_5a : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_5b : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_5e : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_5f : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_62 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_63 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_66 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_67 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_6a : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_6b : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_6e : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_6f : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_72 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_73 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_76 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_77 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_7a : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_7b : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_7e : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_7f : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_8 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_82 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_83 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_86 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_87 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_8a : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_8b : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_8e : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_8f : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_92 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_93 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_96 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_97 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_9a : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_9b : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_9e : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_9f : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_a2 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_a3 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_a6 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_a7 : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_e : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  ORGB6_f : 0 0 : 380 380 : Used 1 time 0
+ Sort Area is  radius_2 : 0 0 : 238 238 : Used 1 time 0
+ Sort Area is  radius_4 : 0 0 : 238 238 : Used 1 time 0
+ Sort Area is  radius_7 : 0 0 : 238 238 : Used 1 time 0
+ DSP resource Status: p_2_out_0 0 1981 1981: Used 1 time : Accepted (1 < 90) uniquify 0 
+DSP Report: Generating DSP p_2_out, operation Mode is (post resource management): (C or 0)+A*(B:0x3e7).
+DSP Report: operator p_1_out is absorbed into DSP p_2_out.
+DSP Report: operator p_0_out is absorbed into DSP p_2_out.
+ DSP resource Status: radius_2 0 238 238: Used 1 time : Rejected (163 > 90) uniquify 0 
+ DSP resource Status: radius_4 0 238 238: Used 1 time : Rejected (164 > 90) uniquify 0 
+ DSP resource Status: radius_7 0 238 238: Used 1 time : Rejected (165 > 90) uniquify 0 
+ DSP resource Status: ORGB6_5 0 380 380: Used 1 time : Rejected (115 > 90) uniquify 0 
+ DSP resource Status: ORGB6_8 0 380 380: Used 1 time : Rejected (140 > 90) uniquify 0 
+ DSP resource Status: radius_squared_c 0 2916 2916: Used 1 time : Accepted (82 < 90) uniquify 0 
+ DSP resource Status: ORGB3_b 0 2982 2982: Used 1 time : Accepted (81 < 90) uniquify 0 
+ DSP resource Status: ORGB3_9 0 2982 2982: Used 1 time : Accepted (66 < 90) uniquify 0 
+ DSP resource Status: ORGB6_e 0 380 380: Used 1 time : Rejected (161 > 90) uniquify 0 
+ DSP resource Status: ORGB6_f 0 380 380: Used 1 time : Rejected (162 > 90) uniquify 0 
+ DSP resource Status: ORGB3_11 0 2982 2982: Used 1 time : Accepted (3 < 90) uniquify 0 
+ DSP resource Status: ORGB3_10 0 2982 2982: Used 1 time : Accepted (2 < 90) uniquify 0 
+ DSP resource Status: ORGB6_12 0 380 380: Used 1 time : Accepted (83 < 90) uniquify 0 
+ DSP resource Status: ORGB6_13 0 380 380: Used 1 time : Accepted (84 < 90) uniquify 0 
+ DSP resource Status: ORGB3_15 0 2982 2982: Used 1 time : Accepted (5 < 90) uniquify 0 
+ DSP resource Status: ORGB3_14 0 2982 2982: Used 1 time : Accepted (4 < 90) uniquify 0 
+ DSP resource Status: ORGB6_16 0 380 380: Used 1 time : Accepted (85 < 90) uniquify 0 
+ DSP resource Status: ORGB6_17 0 380 380: Used 1 time : Accepted (86 < 90) uniquify 0 
+ DSP resource Status: ORGB3_19 0 2982 2982: Used 1 time : Accepted (7 < 90) uniquify 0 
+ DSP resource Status: ORGB3_18 0 2982 2982: Used 1 time : Accepted (6 < 90) uniquify 0 
+ DSP resource Status: ORGB6_1a 0 380 380: Used 1 time : Accepted (87 < 90) uniquify 0 
+ DSP resource Status: ORGB6_1b 0 380 380: Used 1 time : Accepted (88 < 90) uniquify 0 
+ DSP resource Status: ORGB3_1d 0 2982 2982: Used 1 time : Accepted (9 < 90) uniquify 0 
+ DSP resource Status: ORGB3_1c 0 2982 2982: Used 1 time : Accepted (8 < 90) uniquify 0 
+ DSP resource Status: ORGB6_1e 0 380 380: Used 1 time : Accepted (89 < 90) uniquify 0 
+ DSP resource Status: ORGB6_1f 0 380 380: Used 1 time : Accepted (90 < 90) uniquify 0 
+ DSP resource Status: ORGB3_21 0 2982 2982: Used 1 time : Accepted (11 < 90) uniquify 0 
+ DSP resource Status: ORGB3_20 0 2982 2982: Used 1 time : Accepted (10 < 90) uniquify 0 
+ DSP resource Status: ORGB6_22 0 380 380: Used 1 time : Rejected (91 > 90) uniquify 0 
+ DSP resource Status: ORGB6_23 0 380 380: Used 1 time : Rejected (92 > 90) uniquify 0 
+ DSP resource Status: ORGB3_25 0 2982 2982: Used 1 time : Accepted (13 < 90) uniquify 0 
+ DSP resource Status: ORGB3_24 0 2982 2982: Used 1 time : Accepted (12 < 90) uniquify 0 
+ DSP resource Status: ORGB6_26 0 380 380: Used 1 time : Rejected (93 > 90) uniquify 0 
+ DSP resource Status: ORGB6_27 0 380 380: Used 1 time : Rejected (94 > 90) uniquify 0 
+ DSP resource Status: ORGB3_29 0 2982 2982: Used 1 time : Accepted (15 < 90) uniquify 0 
+ DSP resource Status: ORGB3_28 0 2982 2982: Used 1 time : Accepted (14 < 90) uniquify 0 
+ DSP resource Status: ORGB6_2a 0 380 380: Used 1 time : Rejected (95 > 90) uniquify 0 
+ DSP resource Status: ORGB6_2b 0 380 380: Used 1 time : Rejected (96 > 90) uniquify 0 
+ DSP resource Status: ORGB3_2d 0 2982 2982: Used 1 time : Accepted (17 < 90) uniquify 0 
+ DSP resource Status: ORGB3_2c 0 2982 2982: Used 1 time : Accepted (16 < 90) uniquify 0 
+ DSP resource Status: ORGB6_2e 0 380 380: Used 1 time : Rejected (97 > 90) uniquify 0 
+ DSP resource Status: ORGB6_2f 0 380 380: Used 1 time : Rejected (98 > 90) uniquify 0 
+ DSP resource Status: ORGB3_31 0 2982 2982: Used 1 time : Accepted (19 < 90) uniquify 0 
+ DSP resource Status: ORGB3_30 0 2982 2982: Used 1 time : Accepted (18 < 90) uniquify 0 
+ DSP resource Status: ORGB6_32 0 380 380: Used 1 time : Rejected (99 > 90) uniquify 0 
+ DSP resource Status: ORGB6_33 0 380 380: Used 1 time : Rejected (100 > 90) uniquify 0 
+ DSP resource Status: ORGB3_35 0 2982 2982: Used 1 time : Accepted (21 < 90) uniquify 0 
+ DSP resource Status: ORGB3_34 0 2982 2982: Used 1 time : Accepted (20 < 90) uniquify 0 
+ DSP resource Status: ORGB6_36 0 380 380: Used 1 time : Rejected (101 > 90) uniquify 0 
+ DSP resource Status: ORGB6_37 0 380 380: Used 1 time : Rejected (102 > 90) uniquify 0 
+ DSP resource Status: ORGB3_39 0 2982 2982: Used 1 time : Accepted (23 < 90) uniquify 0 
+ DSP resource Status: ORGB3_38 0 2982 2982: Used 1 time : Accepted (22 < 90) uniquify 0 
+ DSP resource Status: ORGB6_3a 0 380 380: Used 1 time : Rejected (103 > 90) uniquify 0 
+ DSP resource Status: ORGB6_3b 0 380 380: Used 1 time : Rejected (104 > 90) uniquify 0 
+ DSP resource Status: ORGB3_3d 0 2982 2982: Used 1 time : Accepted (25 < 90) uniquify 0 
+ DSP resource Status: ORGB3_3c 0 2982 2982: Used 1 time : Accepted (24 < 90) uniquify 0 
+ DSP resource Status: ORGB6_3e 0 380 380: Used 1 time : Rejected (105 > 90) uniquify 0 
+ DSP resource Status: ORGB6_3f 0 380 380: Used 1 time : Rejected (106 > 90) uniquify 0 
+ DSP resource Status: ORGB3_41 0 2982 2982: Used 1 time : Accepted (27 < 90) uniquify 0 
+ DSP resource Status: ORGB3_40 0 2982 2982: Used 1 time : Accepted (26 < 90) uniquify 0 
+ DSP resource Status: ORGB6_42 0 380 380: Used 1 time : Rejected (107 > 90) uniquify 0 
+ DSP resource Status: ORGB6_43 0 380 380: Used 1 time : Rejected (108 > 90) uniquify 0 
+ DSP resource Status: ORGB3_45 0 2982 2982: Used 1 time : Accepted (29 < 90) uniquify 0 
+ DSP resource Status: ORGB3_44 0 2982 2982: Used 1 time : Accepted (28 < 90) uniquify 0 
+ DSP resource Status: ORGB6_46 0 380 380: Used 1 time : Rejected (109 > 90) uniquify 0 
+ DSP resource Status: ORGB6_47 0 380 380: Used 1 time : Rejected (110 > 90) uniquify 0 
+ DSP resource Status: ORGB3_49 0 2982 2982: Used 1 time : Accepted (31 < 90) uniquify 0 
+ DSP resource Status: ORGB3_48 0 2982 2982: Used 1 time : Accepted (30 < 90) uniquify 0 
+ DSP resource Status: ORGB6_4a 0 380 380: Used 1 time : Rejected (111 > 90) uniquify 0 
+ DSP resource Status: ORGB6_4b 0 380 380: Used 1 time : Rejected (112 > 90) uniquify 0 
+ DSP resource Status: ORGB3_4d 0 2982 2982: Used 1 time : Accepted (33 < 90) uniquify 0 
+ DSP resource Status: ORGB3_4c 0 2982 2982: Used 1 time : Accepted (32 < 90) uniquify 0 
+ DSP resource Status: ORGB6_4e 0 380 380: Used 1 time : Rejected (113 > 90) uniquify 0 
+ DSP resource Status: ORGB6_4f 0 380 380: Used 1 time : Rejected (114 > 90) uniquify 0 
+ DSP resource Status: ORGB3_51 0 2982 2982: Used 1 time : Accepted (35 < 90) uniquify 0 
+ DSP resource Status: ORGB3_50 0 2982 2982: Used 1 time : Accepted (34 < 90) uniquify 0 
+ DSP resource Status: ORGB6_52 0 380 380: Used 1 time : Rejected (116 > 90) uniquify 0 
+ DSP resource Status: ORGB6_53 0 380 380: Used 1 time : Rejected (117 > 90) uniquify 0 
+ DSP resource Status: ORGB3_55 0 2982 2982: Used 1 time : Accepted (37 < 90) uniquify 0 
+ DSP resource Status: ORGB3_54 0 2982 2982: Used 1 time : Accepted (36 < 90) uniquify 0 
+ DSP resource Status: ORGB6_56 0 380 380: Used 1 time : Rejected (118 > 90) uniquify 0 
+ DSP resource Status: ORGB6_57 0 380 380: Used 1 time : Rejected (119 > 90) uniquify 0 
+ DSP resource Status: ORGB3_59 0 2982 2982: Used 1 time : Accepted (39 < 90) uniquify 0 
+ DSP resource Status: ORGB3_58 0 2982 2982: Used 1 time : Accepted (38 < 90) uniquify 0 
+ DSP resource Status: ORGB6_5a 0 380 380: Used 1 time : Rejected (120 > 90) uniquify 0 
+ DSP resource Status: ORGB6_5b 0 380 380: Used 1 time : Rejected (121 > 90) uniquify 0 
+ DSP resource Status: ORGB3_5d 0 2982 2982: Used 1 time : Accepted (41 < 90) uniquify 0 
+ DSP resource Status: ORGB3_5c 0 2982 2982: Used 1 time : Accepted (40 < 90) uniquify 0 
+ DSP resource Status: ORGB6_5e 0 380 380: Used 1 time : Rejected (122 > 90) uniquify 0 
+ DSP resource Status: ORGB6_5f 0 380 380: Used 1 time : Rejected (123 > 90) uniquify 0 
+ DSP resource Status: ORGB3_61 0 2982 2982: Used 1 time : Accepted (43 < 90) uniquify 0 
+ DSP resource Status: ORGB3_60 0 2982 2982: Used 1 time : Accepted (42 < 90) uniquify 0 
+ DSP resource Status: ORGB6_62 0 380 380: Used 1 time : Rejected (124 > 90) uniquify 0 
+ DSP resource Status: ORGB6_63 0 380 380: Used 1 time : Rejected (125 > 90) uniquify 0 
+ DSP resource Status: ORGB3_65 0 2982 2982: Used 1 time : Accepted (45 < 90) uniquify 0 
+ DSP resource Status: ORGB3_64 0 2982 2982: Used 1 time : Accepted (44 < 90) uniquify 0 
+ DSP resource Status: ORGB6_66 0 380 380: Used 1 time : Rejected (126 > 90) uniquify 0 
+ DSP resource Status: ORGB6_67 0 380 380: Used 1 time : Rejected (127 > 90) uniquify 0 
+ DSP resource Status: ORGB3_69 0 2982 2982: Used 1 time : Accepted (47 < 90) uniquify 0 
+ DSP resource Status: ORGB3_68 0 2982 2982: Used 1 time : Accepted (46 < 90) uniquify 0 
+ DSP resource Status: ORGB6_6a 0 380 380: Used 1 time : Rejected (128 > 90) uniquify 0 
+ DSP resource Status: ORGB6_6b 0 380 380: Used 1 time : Rejected (129 > 90) uniquify 0 
+ DSP resource Status: ORGB3_6d 0 2982 2982: Used 1 time : Accepted (49 < 90) uniquify 0 
+ DSP resource Status: ORGB3_6c 0 2982 2982: Used 1 time : Accepted (48 < 90) uniquify 0 
+ DSP resource Status: ORGB6_6e 0 380 380: Used 1 time : Rejected (130 > 90) uniquify 0 
+ DSP resource Status: ORGB6_6f 0 380 380: Used 1 time : Rejected (131 > 90) uniquify 0 
+ DSP resource Status: ORGB3_71 0 2982 2982: Used 1 time : Accepted (51 < 90) uniquify 0 
+ DSP resource Status: ORGB3_70 0 2982 2982: Used 1 time : Accepted (50 < 90) uniquify 0 
+ DSP resource Status: ORGB6_72 0 380 380: Used 1 time : Rejected (132 > 90) uniquify 0 
+ DSP resource Status: ORGB6_73 0 380 380: Used 1 time : Rejected (133 > 90) uniquify 0 
+ DSP resource Status: ORGB3_75 0 2982 2982: Used 1 time : Accepted (53 < 90) uniquify 0 
+ DSP resource Status: ORGB3_74 0 2982 2982: Used 1 time : Accepted (52 < 90) uniquify 0 
+ DSP resource Status: ORGB6_76 0 380 380: Used 1 time : Rejected (134 > 90) uniquify 0 
+ DSP resource Status: ORGB6_77 0 380 380: Used 1 time : Rejected (135 > 90) uniquify 0 
+ DSP resource Status: ORGB3_79 0 2982 2982: Used 1 time : Accepted (55 < 90) uniquify 0 
+ DSP resource Status: ORGB3_78 0 2982 2982: Used 1 time : Accepted (54 < 90) uniquify 0 
+ DSP resource Status: ORGB6_7a 0 380 380: Used 1 time : Rejected (136 > 90) uniquify 0 
+ DSP resource Status: ORGB6_7b 0 380 380: Used 1 time : Rejected (137 > 90) uniquify 0 
+ DSP resource Status: ORGB3_7d 0 2982 2982: Used 1 time : Accepted (57 < 90) uniquify 0 
+ DSP resource Status: ORGB3_7c 0 2982 2982: Used 1 time : Accepted (56 < 90) uniquify 0 
+ DSP resource Status: ORGB6_7e 0 380 380: Used 1 time : Rejected (138 > 90) uniquify 0 
+ DSP resource Status: ORGB6_7f 0 380 380: Used 1 time : Rejected (139 > 90) uniquify 0 
+ DSP resource Status: ORGB3_81 0 2982 2982: Used 1 time : Accepted (59 < 90) uniquify 0 
+ DSP resource Status: ORGB3_80 0 2982 2982: Used 1 time : Accepted (58 < 90) uniquify 0 
+ DSP resource Status: ORGB6_82 0 380 380: Used 1 time : Rejected (141 > 90) uniquify 0 
+ DSP resource Status: ORGB6_83 0 380 380: Used 1 time : Rejected (142 > 90) uniquify 0 
+ DSP resource Status: ORGB3_85 0 2982 2982: Used 1 time : Accepted (61 < 90) uniquify 0 
+ DSP resource Status: ORGB3_84 0 2982 2982: Used 1 time : Accepted (60 < 90) uniquify 0 
+ DSP resource Status: ORGB6_86 0 380 380: Used 1 time : Rejected (143 > 90) uniquify 0 
+ DSP resource Status: ORGB6_87 0 380 380: Used 1 time : Rejected (144 > 90) uniquify 0 
+ DSP resource Status: ORGB3_89 0 2982 2982: Used 1 time : Accepted (63 < 90) uniquify 0 
+ DSP resource Status: ORGB3_88 0 2982 2982: Used 1 time : Accepted (62 < 90) uniquify 0 
+ DSP resource Status: ORGB6_8a 0 380 380: Used 1 time : Rejected (145 > 90) uniquify 0 
+ DSP resource Status: ORGB6_8b 0 380 380: Used 1 time : Rejected (146 > 90) uniquify 0 
+ DSP resource Status: ORGB3_8d 0 2982 2982: Used 1 time : Accepted (65 < 90) uniquify 0 
+ DSP resource Status: ORGB3_8c 0 2982 2982: Used 1 time : Accepted (64 < 90) uniquify 0 
+ DSP resource Status: ORGB6_8e 0 380 380: Used 1 time : Rejected (147 > 90) uniquify 0 
+ DSP resource Status: ORGB6_8f 0 380 380: Used 1 time : Rejected (148 > 90) uniquify 0 
+ DSP resource Status: ORGB3_91 0 2982 2982: Used 1 time : Accepted (68 < 90) uniquify 0 
+ DSP resource Status: ORGB3_90 0 2982 2982: Used 1 time : Accepted (67 < 90) uniquify 0 
+ DSP resource Status: ORGB6_92 0 380 380: Used 1 time : Rejected (149 > 90) uniquify 0 
+ DSP resource Status: ORGB6_93 0 380 380: Used 1 time : Rejected (150 > 90) uniquify 0 
+ DSP resource Status: ORGB3_95 0 2982 2982: Used 1 time : Accepted (70 < 90) uniquify 0 
+ DSP resource Status: ORGB3_94 0 2982 2982: Used 1 time : Accepted (69 < 90) uniquify 0 
+ DSP resource Status: ORGB6_96 0 380 380: Used 1 time : Rejected (151 > 90) uniquify 0 
+ DSP resource Status: ORGB6_97 0 380 380: Used 1 time : Rejected (152 > 90) uniquify 0 
+ DSP resource Status: ORGB3_99 0 2982 2982: Used 1 time : Accepted (72 < 90) uniquify 0 
+ DSP resource Status: ORGB3_98 0 2982 2982: Used 1 time : Accepted (71 < 90) uniquify 0 
+ DSP resource Status: ORGB6_9a 0 380 380: Used 1 time : Rejected (153 > 90) uniquify 0 
+ DSP resource Status: ORGB6_9b 0 380 380: Used 1 time : Rejected (154 > 90) uniquify 0 
+ DSP resource Status: ORGB3_9d 0 2982 2982: Used 1 time : Accepted (74 < 90) uniquify 0 
+ DSP resource Status: ORGB3_9c 0 2982 2982: Used 1 time : Accepted (73 < 90) uniquify 0 
+ DSP resource Status: ORGB6_9e 0 380 380: Used 1 time : Rejected (155 > 90) uniquify 0 
+ DSP resource Status: ORGB6_9f 0 380 380: Used 1 time : Rejected (156 > 90) uniquify 0 
+ DSP resource Status: ORGB3_a1 0 2982 2982: Used 1 time : Accepted (76 < 90) uniquify 0 
+ DSP resource Status: ORGB3_a0 0 2982 2982: Used 1 time : Accepted (75 < 90) uniquify 0 
+ DSP resource Status: ORGB6_a2 0 380 380: Used 1 time : Rejected (157 > 90) uniquify 0 
+ DSP resource Status: ORGB6_a3 0 380 380: Used 1 time : Rejected (158 > 90) uniquify 0 
+ DSP resource Status: ORGB3_a5 0 2982 2982: Used 1 time : Accepted (78 < 90) uniquify 0 
+ DSP resource Status: ORGB3_a4 0 2982 2982: Used 1 time : Accepted (77 < 90) uniquify 0 
+ DSP resource Status: ORGB6_a6 0 380 380: Used 1 time : Rejected (159 > 90) uniquify 0 
+ DSP resource Status: ORGB6_a7 0 380 380: Used 1 time : Rejected (160 > 90) uniquify 0 
+ DSP resource Status: ORGB3_a9 0 2982 2982: Used 1 time : Accepted (80 < 90) uniquify 0 
+ DSP resource Status: ORGB3_a8 0 2982 2982: Used 1 time : Accepted (79 < 90) uniquify 0 
+DSP Report: Generating DSP radius_squared, operation Mode is (post resource management): A*B.
+DSP Report: operator radius_squared is absorbed into DSP radius_squared.
+DSP Report: operator radius_squared is absorbed into DSP radius_squared.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: Generating DSP ORGB3, operation Mode is (post resource management): A*B.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+DSP Report: operator ORGB3 is absorbed into DSP ORGB3.
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++----------------+--------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name     | DSP Mapping        | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++----------------+--------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|physics_engine  | (C or 0)+A*B       | 25     | 11     | 10     | -      | 36     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|bounds_detector | A*(B:0x1f4)        | 10     | 9      | -      | -      | 19     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_manager    | A*(B:0x1f4)        | 10     | 9      | -      | -      | 19     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*(B:0x1f4)        | 10     | 9      | -      | -      | 19     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 20     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | -C+A*(B:0x3e8)+1-1 | 10     | 10     | 21     | -      | 21     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer   | A*B                | 21     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++----------------+--------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:55 ; elapsed = 00:02:24 . Memory (MB): peak = 1873.906 ; gain = 1152.832
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:02:06 ; elapsed = 00:02:36 . Memory (MB): peak = 1873.906 ; gain = 1152.832
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:02:26 ; elapsed = 00:02:57 . Memory (MB): peak = 1924.043 ; gain = 1202.969
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:02:34 ; elapsed = 00:03:06 . Memory (MB): peak = 2018.199 ; gain = 1297.125
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:34 ; elapsed = 00:03:06 . Memory (MB): peak = 2018.199 ; gain = 1297.125
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:40 ; elapsed = 00:03:12 . Memory (MB): peak = 2018.199 ; gain = 1297.125
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:02:40 ; elapsed = 00:03:12 . Memory (MB): peak = 2018.199 ; gain = 1297.125
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:02:40 ; elapsed = 00:03:13 . Memory (MB): peak = 2018.199 ; gain = 1297.125
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:02:40 ; elapsed = 00:03:13 . Memory (MB): peak = 2018.199 ; gain = 1297.125
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++---------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name    | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++---------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|physics_engine | Dynamic     | -      | -      | -      | -      | 25     | -    | -    | -    | -    | -     | 0    | 1    | 
+|ball_renderer  | A*B         | 15     | 15     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|ball_renderer  | A*B         | 30     | 17     | -      | -      | 42     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++---------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+--------+------+
+|      |Cell    |Count |
++------+--------+------+
+|1     |BUFG    |     1|
+|2     |CARRY4  |  3545|
+|3     |DSP48E1 |    82|
+|5     |LUT1    |  1811|
+|6     |LUT2    |  7405|
+|7     |LUT3    |  2362|
+|8     |LUT4    |  2130|
+|9     |LUT5    |  2864|
+|10    |LUT6    |  3902|
+|11    |MUXF7   |   276|
+|12    |MUXF8   |   138|
+|13    |FDCE    |   227|
+|14    |FDPE    |     5|
+|15    |FDRE    |  3261|
+|16    |IBUF    |     2|
+|17    |OBUF    |    14|
++------+--------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:02:40 ; elapsed = 00:03:13 . Memory (MB): peak = 2018.199 ; gain = 1297.125
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 11 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:02:25 ; elapsed = 00:03:07 . Memory (MB): peak = 2018.199 ; gain = 1221.207
+Synthesis Optimization Complete : Time (s): cpu = 00:02:41 ; elapsed = 00:03:13 . Memory (MB): peak = 2018.199 ; gain = 1297.125
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.533 . Memory (MB): peak = 2043.848 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 4041 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.024 . Memory (MB): peak = 2050.609 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: ebfef1c0
+INFO: [Common 17-83] Releasing license: Synthesis
+43 Infos, 121 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:02:58 ; elapsed = 00:03:37 . Memory (MB): peak = 2050.609 ; gain = 1514.945
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.088 . Memory (MB): peak = 2050.609 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/FPGA-Ball-Physics/implementation/implementation.runs/synth_1/FPGA_Ball_Physics.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file FPGA_Ball_Physics_utilization_synth.rpt -pb FPGA_Ball_Physics_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 10 01:55:17 2026...

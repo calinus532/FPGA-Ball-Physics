@@ -115,12 +115,6 @@ assertion/failure/ignore=0
 assertion/warning/ignore=0
 assertion/break_severity=3
 assertion/builtin/break_severity=3
-[Groups]
-rtl=1
-simulation=1
-testbench=1
-constraints=1
-graphics=1
 [Files]
 /top_module.sv=-1
 rtl/ball_manager.sv=-1
@@ -145,3 +139,9 @@ graphics/ball_renderer.sv=-1
 .\src\testbench\tb_top_module.sv=SystemVerilog Source Code
 .\src\graphics\vga_controller.sv=SystemVerilog Source Code
 .\src\graphics\ball_renderer.sv=SystemVerilog Source Code
+[Groups]
+rtl=1
+simulation=1
+testbench=1
+constraints=1
+graphics=1

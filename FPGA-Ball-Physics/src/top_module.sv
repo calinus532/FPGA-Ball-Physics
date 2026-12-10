@@ -1,29 +1,29 @@
 module FPGA_Ball_Physics(
 		input clk,
 		input arst,
-		input [9:0] Bsize,
-		input [9:0] Gravity,
-		input [9:0] Dampen,
-		input [9:0] Bounce,
-		input [9:0] Bcount,
 		output HSYNC,
 		output VSYNC,
-		output VIDEOON,
-		output [23:0] outColor
+		output [11:0] outColor
 	);
 	
-	localparam maxCount = 1000;
+    localparam [9:0] Bsize = 10'd40;
+    localparam [9:0] Gravity = 10'd600;
+    localparam [9:0] Dampen = 10'd999;
+    localparam [9:0] Bounce = 10'd950;
+
+	localparam maxCount = 40;
+    localparam [9:0] Bcount = maxCount;
 	
 	logic update;
 	
 	logic [19:0] x [maxCount-1:0];
 	logic [18:0] y [maxCount-1:0];
-	logic [23:0] color [maxCount-1:0];
+	logic [11:0] color [maxCount-1:0];
 	
-	ball_manager manager_inst(
+	ball_manager #(.maxCount(maxCount)) manager_inst(
 		.clk(clk),
 	    .arst(arst),
-		.update(update),
+	    .update(update),
 		.Bsize(Bsize),
 		.Gravity(Gravity),
 		.Dampen(Dampen),
@@ -37,6 +37,8 @@ module FPGA_Ball_Physics(
 	logic [9:0] pixelX;
 	logic [9:0] pixelY;
 	
+	logic VIDEOON;
+	
 	vga_controller vga_inst(
 		.clk(clk),
 	    .arst(arst),
@@ -48,26 +50,20 @@ module FPGA_Ball_Physics(
 		.pixelY(pixelY)
 	);
 	
-	logic [23:0] outColors [maxCount:0];
-	assign outColors[0] = 24'h000000;
+	logic [11:0] outColors [maxCount:0];
+	assign outColors[0] = 12'h000;
 	
-	genvar i;
-	generate
-	    for (i = 0; i < maxCount; i = i + 1) begin
-			ball_renderer rend_inst (
-				.ena(i<Bcount),
-				.xc(x[i]),
-	            .yc(y[i]),
-	            .Bsize(Bsize),
-	            .prevRGB(outColors[i]),
-	            .IRGB(color[i]),
-	            .pixelX(pixelX),
-	            .pixelY(pixelY),
-	            .ORGB(outColors[i+1])
-	        );
-	    end
-	endgenerate
+	ball_renderer #(.maxCount(maxCount)) rend_inst (
+            .xc(x),
+            .yc(y),
+            .Bsize(Bsize),
+            .prevRGB(outColors[maxCount-1:0]),
+            .IRGB(color),
+            .pixelX(pixelX),
+            .pixelY(pixelY),
+            .ORGB(outColors[maxCount:1])
+        );
 	
-	assign outColor = VIDEOON ? outColors[Bcount] : 24'h000000;
+	assign outColor = VIDEOON ? outColors[maxCount] : 12'h000;
 		
 endmodule
