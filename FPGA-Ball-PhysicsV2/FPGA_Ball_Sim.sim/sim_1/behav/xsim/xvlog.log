@@ -1,0 +1,22 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/FPGA-Ball-Physics/FPGA-Ball-PhysicsV2/FPGA_Ball_Sim.srcs/Classes/BCD.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/FPGA-Ball-Physics/FPGA-Ball-PhysicsV2/FPGA_Ball_Sim.srcs/RTL/ball_obj.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ball_obj
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/FPGA-Ball-Physics/FPGA-Ball-PhysicsV2/FPGA_Ball_Sim.srcs/Render/ball_renderer.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ball_renderer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/FPGA-Ball-Physics/FPGA-Ball-PhysicsV2/FPGA_Ball_Sim.srcs/RTL/bounds.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bounds
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/FPGA-Ball-Physics/FPGA-Ball-PhysicsV2/FPGA_Ball_Sim.srcs/RTL/physics.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module physics
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/FPGA-Ball-Physics/FPGA-Ball-PhysicsV2/FPGA_Ball_Sim.srcs/top_module.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module top_module
+ERROR: [VRFC 10-2951] 'BALL_NUM' is not a constant [D:/FPGA-Ball-Physics/FPGA-Ball-PhysicsV2/FPGA_Ball_Sim.srcs/top_module.sv:33]
+ERROR: [VRFC 10-1775] range must be bounded by constant expressions [D:/FPGA-Ball-Physics/FPGA-Ball-PhysicsV2/FPGA_Ball_Sim.srcs/top_module.sv:33]
+ERROR: [VRFC 10-2951] 'BALL_NUM' is not a constant [D:/FPGA-Ball-Physics/FPGA-Ball-PhysicsV2/FPGA_Ball_Sim.srcs/top_module.sv:34]
+ERROR: [VRFC 10-1775] range must be bounded by constant expressions [D:/FPGA-Ball-Physics/FPGA-Ball-PhysicsV2/FPGA_Ball_Sim.srcs/top_module.sv:34]
+ERROR: [VRFC 10-2951] 'BALL_NUM' is not a constant [D:/FPGA-Ball-Physics/FPGA-Ball-PhysicsV2/FPGA_Ball_Sim.srcs/top_module.sv:37]
+ERROR: [VRFC 10-1775] range must be bounded by constant expressions [D:/FPGA-Ball-Physics/FPGA-Ball-PhysicsV2/FPGA_Ball_Sim.srcs/top_module.sv:37]
+ERROR: [VRFC 10-2951] 'BALL_NUM' is not a constant [D:/FPGA-Ball-Physics/FPGA-Ball-PhysicsV2/FPGA_Ball_Sim.srcs/top_module.sv:38]
+ERROR: [VRFC 10-1775] range must be bounded by constant expressions [D:/FPGA-Ball-Physics/FPGA-Ball-PhysicsV2/FPGA_Ball_Sim.srcs/top_module.sv:38]
+ERROR: [VRFC 10-2951] 'BALL_NUM' is not a constant [D:/FPGA-Ball-Physics/FPGA-Ball-PhysicsV2/FPGA_Ball_Sim.srcs/top_module.sv:40]
+ERROR: [VRFC 10-1775] range must be bounded by constant expressions [D:/FPGA-Ball-Physics/FPGA-Ball-PhysicsV2/FPGA_Ball_Sim.srcs/top_module.sv:40]
+ERROR: [VRFC 10-8530] module 'top_module' is ignored due to previous errors [D:/FPGA-Ball-Physics/FPGA-Ball-PhysicsV2/FPGA_Ball_Sim.srcs/top_module.sv:3]
