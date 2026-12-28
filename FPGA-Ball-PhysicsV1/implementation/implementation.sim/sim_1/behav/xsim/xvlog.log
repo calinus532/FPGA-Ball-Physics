@@ -1,0 +1,18 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ball_manager
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/graphics/ball_renderer.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ball_renderer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/bounds_detector.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bounds_detector
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/color_generator.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module color_generator
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/physics_engine.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module physics_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/random_generator.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module random_generator
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/top_module.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module FPGA_Ball_Physics
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/graphics/vga_controller.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module vga_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/testbench/tb_top_module.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_top_module

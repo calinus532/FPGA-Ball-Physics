@@ -1,0 +1,30 @@
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/Vivado/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_top_module_behav xil_defaultlib.tb_top_module xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/top_module.sv" Line 1. Module FPGA_Ball_Physics_default doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/ball_manager.sv" Line 1. Module ball_manager(maxCount=40) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/random_generator.sv" Line 1. Module random_generator doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/color_generator.sv" Line 1. Module color_generator doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/physics_engine.sv" Line 1. Module physics_engine doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/rtl/bounds_detector.sv" Line 1. Module bounds_detector doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/graphics/vga_controller.sv" Line 1. Module vga_controller_default doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/FPGA-Ball-Physics/FPGA-Ball-Physics/src/graphics/ball_renderer.sv" Line 1. Module ball_renderer(maxCount=40) doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.random_generator
+Compiling module xil_defaultlib.color_generator
+Compiling module xil_defaultlib.physics_engine
+Compiling module xil_defaultlib.bounds_detector
+Compiling module xil_defaultlib.ball_manager(maxCount=40)
+Compiling module xil_defaultlib.vga_controller_default
+Compiling module xil_defaultlib.ball_renderer(maxCount=40)
+Compiling module xil_defaultlib.FPGA_Ball_Physics_default
+Compiling module xil_defaultlib.tb_top_module
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_top_module_behav

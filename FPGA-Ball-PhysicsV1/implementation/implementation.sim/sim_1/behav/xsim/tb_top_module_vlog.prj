@@ -1,0 +1,17 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  --include "../../../../../../Vivado/2025.2/Vivado/data/rsb/busdef" \
+"../../../../../FPGA-Ball-Physics/src/rtl/ball_manager.sv" \
+"../../../../../FPGA-Ball-Physics/src/graphics/ball_renderer.sv" \
+"../../../../../FPGA-Ball-Physics/src/rtl/bounds_detector.sv" \
+"../../../../../FPGA-Ball-Physics/src/rtl/color_generator.sv" \
+"../../../../../FPGA-Ball-Physics/src/rtl/physics_engine.sv" \
+"../../../../../FPGA-Ball-Physics/src/rtl/random_generator.sv" \
+"../../../../../FPGA-Ball-Physics/src/top_module.sv" \
+"../../../../../FPGA-Ball-Physics/src/graphics/vga_controller.sv" \
+"../../../../../FPGA-Ball-Physics/src/testbench/tb_top_module.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

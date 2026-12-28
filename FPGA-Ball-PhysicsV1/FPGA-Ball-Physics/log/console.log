@@ -1,0 +1,26 @@
+# ELBREAD: Elaboration process.
+# ELBREAD: Warning: ELBREAD_0049 The "FPGA_Ball_Physics" design unit does not have a time unit/precision defined but other design units do.
+# ELBREAD: Warning: ELBREAD_0049 The "ball_manager" design unit does not have a time unit/precision defined but other design units do.
+# ELBREAD: Warning: ELBREAD_0049 The "vga_controller" design unit does not have a time unit/precision defined but other design units do.
+# ELBREAD: Warning: ELBREAD_0049 The "random_generator" design unit does not have a time unit/precision defined but other design units do.
+# ELBREAD: Warning: ELBREAD_0049 The "color_generator" design unit does not have a time unit/precision defined but other design units do.
+# ELBREAD: Warning: ELBREAD_0049 The "physics_engine" design unit does not have a time unit/precision defined but other design units do.
+# ELBREAD: Warning: ELBREAD_0049 The "bounds_detector" design unit does not have a time unit/precision defined but other design units do.
+# ELBREAD: Elaboration time 0.0 [s].
+alog -O2 -sve -msg 5 -j -sv2k23 -work FPGA-Ball-Physics $dsn/src/testbench/tb_top_module.sv
+# Error: VCP2000 testbench/tb_top_module.sv : (15, 6): Syntax error. Unexpected token: ).
+# Compile failure 1 Errors 0 Warnings  Analysis time: 0[s].
+alog -O2 -sve -msg 5 -j -sv2k23 -work FPGA-Ball-Physics $dsn/src/testbench/tb_top_module.sv
+# Error: VCP2000 testbench/tb_top_module.sv : (14, 9): Syntax error. Unexpected token: ,.
+# Error: VCP2000 testbench/tb_top_module.sv : (15, 5): Syntax error. Unexpected token: ).
+# Compile failure 2 Errors 0 Warnings  Analysis time: 0[s].
+alog -O2 -sve -msg 5 -j -sv2k23 -work FPGA-Ball-Physics $dsn/src/testbench/tb_top_module.sv
+# Warning: VCP2597 testbench/tb_top_module.sv : (9, 1): Some unconnected ports remain at instance: "top_inst". Module "FPGA_Ball_Physics" has unconnected port(s) : "Bsize", "Gravity", "Dampen", "Bounce", "Bcount", "VIDEOON".
+# Unit top modules: tb_top_module.
+# Compile success 0 Errors 1 Warnings  Analysis time: 0[s].
+# done
+alog -O2 -sve -msg 5 -j -sv2k23 -work FPGA-Ball-Physics $dsn/src/testbench/tb_top_module.sv
+# Warning: VCP2597 testbench/tb_top_module.sv : (9, 1): Some unconnected ports remain at instance: "top_inst". Module "FPGA_Ball_Physics" has unconnected port(s) : "Bsize", "Gravity", "Dampen", "Bounce", "Bcount", "VIDEOON".
+# Unit top modules: tb_top_module.
+# Compile success 0 Errors 1 Warnings  Analysis time: 0[s].
+# done

@@ -1,0 +1,382 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Mon Dec 28 19:24:41 2026
+| Host         : AvionEpik running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file top_module_control_sets_placed.rpt
+| Design       : top_module
+| Device       : xc7a35t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |   304 |
+|    Minimum number of control sets                        |   304 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |  2046 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |   304 |
+| >= 0 to < 4        |   291 |
+| >= 4 to < 6        |     0 |
+| >= 6 to < 8        |     0 |
+| >= 8 to < 10       |     0 |
+| >= 10 to < 12      |     1 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     1 |
+| >= 16              |    11 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               0 |            0 |
+| No           | No                    | Yes                    |             129 |          112 |
+| No           | Yes                   | No                     |              96 |           96 |
+| Yes          | No                    | No                     |             864 |          401 |
+| Yes          | No                    | Yes                    |             985 |          347 |
+| Yes          | Yes                   | No                     |               0 |            0 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++--------------------------------------+---------------------------+-------------------------------------+------------------+----------------+--------------+
+|             Clock Signal             |       Enable Signal       |           Set/Reset Signal          | Slice Load Count | Bel Load Count | Bels / Slice |
++--------------------------------------+---------------------------+-------------------------------------+------------------+----------------+--------------+
+|  ball_inst/OVY_reg[3][3]_LDC_i_1_n_0 |                           | ball_inst/OVY_reg[3][3]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVY_reg[3][2]_LDC_i_1_n_0 |                           | ball_inst/OVY_reg[3][2]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVY_reg[3][0]_LDC_i_1_n_0 |                           | ball_inst/OVY_reg[3][0]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVY_reg[3][1]_LDC_i_1_n_0 |                           | ball_inst/OVY_reg[3][1]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVY_reg[4][0]_LDC_i_1_n_0 |                           | ball_inst/OVY_reg[4][0]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVY_reg[0][0]_LDC_i_1_n_0 |                           | ball_inst/OVY_reg[0][0]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVY_reg[0][1]_LDC_i_1_n_0 |                           | ball_inst/OVY_reg[0][1]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVY_reg[0][2]_LDC_i_1_n_0 |                           | ball_inst/OVY_reg[0][2]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVY_reg[0][3]_LDC_i_1_n_0 |                           | ball_inst/OVY_reg[0][3]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVY_reg[2][1]_LDC_i_1_n_0 |                           | ball_inst/OVY_reg[2][1]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVY_reg[2][0]_LDC_i_1_n_0 |                           | ball_inst/OVY_reg[2][0]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVY_reg[1][3]_LDC_i_1_n_0 |                           | ball_inst/OVY_reg[1][3]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVY_reg[2][2]_LDC_i_1_n_0 |                           | ball_inst/OVY_reg[2][2]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVY_reg[2][3]_LDC_i_1_n_0 |                           | ball_inst/OVY_reg[2][3]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVY_reg[1][2]_LDC_i_1_n_0 |                           | ball_inst/OVY_reg[1][2]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVY_reg[1][1]_LDC_i_1_n_0 |                           | ball_inst/OVY_reg[1][1]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVY_reg[1][0]_LDC_i_1_n_0 |                           | ball_inst/OVY_reg[1][0]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVX_reg[4][3]_LDC_i_1_n_0 |                           | ball_inst/OVX_reg[4][3]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVX_reg[3][2]_LDC_i_1_n_0 |                           | ball_inst/OVX_reg[3][2]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVX_reg[4][0]_LDC_i_1_n_0 |                           | ball_inst/OVX_reg[4][0]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVX_reg[4][2]_LDC_i_1_n_0 |                           | ball_inst/OVX_reg[4][2]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVX_reg[3][3]_LDC_i_1_n_0 |                           | ball_inst/OVX_reg[3][3]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVX_reg[4][1]_LDC_i_1_n_0 |                           | ball_inst/OVX_reg[4][1]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVX_reg[5][3]_LDC_i_1_n_0 |                           | ball_inst/OVX_reg[5][3]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVX_reg[5][2]_LDC_i_1_n_0 |                           | ball_inst/OVX_reg[5][2]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVX_reg[5][0]_LDC_i_1_n_0 |                           | ball_inst/OVX_reg[5][0]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVX_reg[5][1]_LDC_i_1_n_0 |                           | ball_inst/OVX_reg[5][1]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVX_reg[0][0]_LDC_i_1_n_0 |                           | ball_inst/OVX_reg[0][0]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVX_reg[0][2]_LDC_i_1_n_0 |                           | ball_inst/OVX_reg[0][2]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVX_reg[1][1]_LDC_i_1_n_0 |                           | ball_inst/OVX_reg[1][1]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVX_reg[1][0]_LDC_i_1_n_0 |                           | ball_inst/OVX_reg[1][0]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVX_reg[0][1]_LDC_i_1_n_0 |                           | ball_inst/OVX_reg[0][1]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVX_reg[0][3]_LDC_i_1_n_0 |                           | ball_inst/OVX_reg[0][3]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVX_reg[3][0]_LDC_i_1_n_0 |                           | ball_inst/OVX_reg[3][0]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVX_reg[2][1]_LDC_i_1_n_0 |                           | ball_inst/OVX_reg[2][1]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVX_reg[2][2]_LDC_i_1_n_0 |                           | ball_inst/OVX_reg[2][2]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVX_reg[1][2]_LDC_i_1_n_0 |                           | ball_inst/OVX_reg[1][2]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVX_reg[2][0]_LDC_i_1_n_0 |                           | ball_inst/OVX_reg[2][0]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVX_reg[2][3]_LDC_i_1_n_0 |                           | ball_inst/OVX_reg[2][3]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVX_reg[1][3]_LDC_i_1_n_0 |                           | ball_inst/OVX_reg[1][3]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVX_reg[3][1]_LDC_i_1_n_0 |                           | ball_inst/OVX_reg[3][1]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVY_reg[5][0]_LDC_i_1_n_0 |                           | ball_inst/OVY_reg[5][0]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVY_reg[4][1]_LDC_i_1_n_0 |                           | ball_inst/OVY_reg[4][1]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVY_reg[4][3]_LDC_i_1_n_0 |                           | ball_inst/OVY_reg[4][3]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVY_reg[5][1]_LDC_i_1_n_0 |                           | ball_inst/OVY_reg[5][1]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVY_reg[5][3]_LDC_i_1_n_0 |                           | ball_inst/OVY_reg[5][3]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVY_reg[4][2]_LDC_i_1_n_0 |                           | ball_inst/OVY_reg[4][2]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OVY_reg[5][2]_LDC_i_1_n_0 |                           | ball_inst/OVY_reg[5][2]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  ball_inst/OX_reg[0][0]_LDC_i_1_n_0  |                           | ball_inst/OX_reg[0][0]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OX_reg[0][2]_LDC_i_1_n_0  |                           | ball_inst/OX_reg[0][2]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OX_reg[1][0]_LDC_i_1_n_0  |                           | ball_inst/OX_reg[1][0]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OX_reg[0][1]_LDC_i_1_n_0  |                           | ball_inst/OX_reg[0][1]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OX_reg[0][3]_LDC_i_1_n_0  |                           | ball_inst/OX_reg[0][3]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OX_reg[1][1]_LDC_i_1_n_0  |                           | ball_inst/OX_reg[1][1]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OX_reg[2][0]_LDC_i_1_n_0  |                           | ball_inst/OX_reg[2][0]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OX_reg[1][3]_LDC_i_1_n_0  |                           | ball_inst/OX_reg[1][3]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OX_reg[1][2]_LDC_i_1_n_0  |                           | ball_inst/OX_reg[1][2]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OX_reg[3][1]_LDC_i_1_n_0  |                           | ball_inst/OX_reg[3][1]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OX_reg[3][0]_LDC_i_1_n_0  |                           | ball_inst/OX_reg[3][0]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OX_reg[2][2]_LDC_i_1_n_0  |                           | ball_inst/OX_reg[2][2]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OX_reg[2][3]_LDC_i_1_n_0  |                           | ball_inst/OX_reg[2][3]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OX_reg[2][1]_LDC_i_1_n_0  |                           | ball_inst/OX_reg[2][1]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OX_reg[4][0]_LDC_i_1_n_0  |                           | ball_inst/OX_reg[4][0]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OX_reg[3][2]_LDC_i_1_n_0  |                           | ball_inst/OX_reg[3][2]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OX_reg[3][3]_LDC_i_1_n_0  |                           | ball_inst/OX_reg[3][3]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OX_reg[4][1]_LDC_i_1_n_0  |                           | ball_inst/OX_reg[4][1]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OX_reg[4][2]_LDC_i_1_n_0  |                           | ball_inst/OX_reg[4][2]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OX_reg[4][3]_LDC_i_1_n_0  |                           | ball_inst/OX_reg[4][3]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OX_reg[5][1]_LDC_i_1_n_0  |                           | ball_inst/OX_reg[5][1]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OX_reg[5][0]_LDC_i_1_n_0  |                           | ball_inst/OX_reg[5][0]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OX_reg[5][2]_LDC_i_1_n_0  |                           | ball_inst/OX_reg[5][2]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OX_reg[5][3]_LDC_i_1_n_0  |                           | ball_inst/OX_reg[5][3]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OY_reg[0][0]_LDC_i_1_n_0  |                           | ball_inst/OY_reg[0][0]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OY_reg[0][1]_LDC_i_1_n_0  |                           | ball_inst/OY_reg[0][1]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OY_reg[0][3]_LDC_i_1_n_0  |                           | ball_inst/OY_reg[0][3]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OY_reg[0][2]_LDC_i_1_n_0  |                           | ball_inst/OY_reg[0][2]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OY_reg[1][0]_LDC_i_1_n_0  |                           | ball_inst/OY_reg[1][0]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OY_reg[1][1]_LDC_i_1_n_0  |                           | ball_inst/OY_reg[1][1]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OY_reg[1][2]_LDC_i_1_n_0  |                           | ball_inst/OY_reg[1][2]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OY_reg[2][0]_LDC_i_1_n_0  |                           | ball_inst/OY_reg[2][0]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OY_reg[1][3]_LDC_i_1_n_0  |                           | ball_inst/OY_reg[1][3]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OY_reg[3][0]_LDC_i_1_n_0  |                           | ball_inst/OY_reg[3][0]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OY_reg[3][1]_LDC_i_1_n_0  |                           | ball_inst/OY_reg[3][1]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OY_reg[2][1]_LDC_i_1_n_0  |                           | ball_inst/OY_reg[2][1]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OY_reg[2][2]_LDC_i_1_n_0  |                           | ball_inst/OY_reg[2][2]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OY_reg[2][3]_LDC_i_1_n_0  |                           | ball_inst/OY_reg[2][3]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OY_reg[4][0]_LDC_i_1_n_0  |                           | ball_inst/OY_reg[4][0]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OY_reg[3][3]_LDC_i_1_n_0  |                           | ball_inst/OY_reg[3][3]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OY_reg[4][1]_LDC_i_1_n_0  |                           | ball_inst/OY_reg[4][1]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OY_reg[3][2]_LDC_i_1_n_0  |                           | ball_inst/OY_reg[3][2]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OY_reg[4][3]_LDC_i_1_n_0  |                           | ball_inst/OY_reg[4][3]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OY_reg[5][1]_LDC_i_1_n_0  |                           | ball_inst/OY_reg[5][1]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OY_reg[5][0]_LDC_i_1_n_0  |                           | ball_inst/OY_reg[5][0]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OY_reg[4][2]_LDC_i_1_n_0  |                           | ball_inst/OY_reg[4][2]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OY_reg[5][3]_LDC_i_1_n_0  |                           | ball_inst/OY_reg[5][3]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  ball_inst/OY_reg[5][2]_LDC_i_1_n_0  |                           | ball_inst/OY_reg[5][2]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVY_reg[3][3]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVY_reg[3][2]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVY_reg[3][0]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVY_reg[3][1]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVY_reg[4][0]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVY_reg[0][0]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVY_reg[0][1]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVY_reg[0][2]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVY_reg[0][3]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVY_reg[1][0]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVY_reg[2][0]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVY_reg[2][2]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVY_reg[1][2]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVY_reg[1][3]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVY_reg[2][1]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVY_reg[1][1]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVY_reg[2][3]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVX_reg[4][0]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVX_reg[3][2]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVX_reg[3][3]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVX_reg[4][2]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVX_reg[4][3]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVX_reg[3][1]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVX_reg[4][1]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVX_reg[5][2]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVX_reg[5][1]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVX_reg[5][3]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVX_reg[5][0]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/ARST_36                   |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVX_reg[1][0]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVX_reg[0][2]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVX_reg[1][1]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVX_reg[0][0]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVX_reg[0][1]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVX_reg[0][3]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVX_reg[2][0]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVX_reg[1][2]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVX_reg[2][2]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVX_reg[2][3]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVX_reg[3][0]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVX_reg[1][3]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVX_reg[2][1]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  pixelTick_BUFG                      |                           | ball_inst/ARST                      |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVY_reg[4][3]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVY_reg[4][2]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVY_reg[4][1]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVY_reg[5][1]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVY_reg[5][0]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVY_reg[5][3]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OVY_reg[5][2]_LDC_i_2_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OX_reg[0][0]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OX_reg[0][1]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OX_reg[1][0]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OX_reg[0][3]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OX_reg[0][2]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OX_reg[2][0]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OX_reg[1][2]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OX_reg[1][3]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OX_reg[1][1]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OX_reg[2][3]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OX_reg[3][1]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OX_reg[2][2]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OX_reg[2][1]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OX_reg[3][0]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OX_reg[4][0]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OX_reg[3][2]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OX_reg[4][1]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OX_reg[3][3]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OX_reg[5][0]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OX_reg[5][1]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OX_reg[4][2]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OX_reg[4][3]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OX_reg[5][3]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OX_reg[5][2]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OY_reg[0][0]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OY_reg[1][0]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OY_reg[0][2]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OY_reg[0][1]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OY_reg[0][3]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OY_reg[1][1]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OY_reg[2][0]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OY_reg[1][2]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OY_reg[1][3]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OY_reg[2][1]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OY_reg[3][1]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OY_reg[2][3]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OY_reg[2][2]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OY_reg[3][0]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OY_reg[4][1]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OY_reg[3][3]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OY_reg[3][2]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OY_reg[4][0]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OY_reg[5][1]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OY_reg[5][0]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OY_reg[4][2]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OY_reg[4][3]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OY_reg[5][3]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | ball_inst/OY_reg[5][2]_LDC_i_2_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVY_reg[3][3]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVY_reg[3][2]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVY_reg[3][0]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVY_reg[3][1]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVY_reg[4][0]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVY_reg[0][0]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVY_reg[0][1]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVY_reg[0][2]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVY_reg[0][3]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVY_reg[2][1]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVY_reg[2][0]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVY_reg[1][3]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVY_reg[2][2]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVY_reg[2][3]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVY_reg[1][2]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVY_reg[1][1]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVY_reg[1][0]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVX_reg[4][3]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVX_reg[3][2]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVX_reg[4][0]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVX_reg[4][2]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVX_reg[3][3]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVX_reg[4][1]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVX_reg[5][3]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVX_reg[5][2]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVX_reg[5][0]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVX_reg[5][1]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVX_reg[0][0]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVX_reg[0][2]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVX_reg[1][1]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVX_reg[1][0]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVX_reg[0][1]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVX_reg[0][3]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVX_reg[3][0]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVX_reg[2][1]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVX_reg[2][2]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVX_reg[1][2]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVX_reg[2][0]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVX_reg[2][3]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVX_reg[1][3]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVX_reg[3][1]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVY_reg[5][0]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVY_reg[4][1]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVY_reg[4][3]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVY_reg[5][1]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVY_reg[5][3]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVY_reg[4][2]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OVY_reg[5][2]_LDC_i_1_n_0 |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OX_reg[0][0]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OX_reg[0][2]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OX_reg[1][0]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OX_reg[0][1]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OX_reg[0][3]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OX_reg[1][1]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OX_reg[2][0]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OX_reg[1][3]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OX_reg[1][2]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OX_reg[3][1]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OX_reg[3][0]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OX_reg[2][2]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OX_reg[2][3]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OX_reg[2][1]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OX_reg[4][0]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OX_reg[3][2]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OX_reg[3][3]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OX_reg[4][1]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OX_reg[4][2]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OX_reg[4][3]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OX_reg[5][1]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OX_reg[5][0]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OX_reg[5][2]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OX_reg[5][3]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OY_reg[0][0]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OY_reg[0][1]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OY_reg[0][3]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OY_reg[0][2]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OY_reg[1][0]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OY_reg[1][1]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OY_reg[1][2]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OY_reg[2][0]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OY_reg[1][3]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OY_reg[3][0]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OY_reg[3][1]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OY_reg[2][1]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OY_reg[2][2]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OY_reg[2][3]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OY_reg[4][0]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OY_reg[3][3]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OY_reg[4][1]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OY_reg[3][2]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OY_reg[4][3]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OY_reg[5][1]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OY_reg[5][0]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OY_reg[4][2]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OY_reg[5][3]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       | isBall_reg_n_0            | ball_inst/OY_reg[5][2]_LDC_i_1_n_0  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG                       |                           | vga_isnt/h_inst/AR[0]               |                2 |              3 |         1.50 |
+|  pixelTick_BUFG                      | vga_isnt/E[0]             | ball_inst/ARST                      |                4 |             10 |         2.50 |
+|  pixelTick_BUFG                      | vga_isnt/h_inst/carry     | vga_isnt/h_inst/AR[0]               |                4 |             15 |         3.75 |
+|  pixelTick_BUFG                      |                           | vga_isnt/h_inst/AR[0]               |               12 |             28 |         2.33 |
+|  pixelTick_BUFG                      | ball_inst/E[0]            |                                     |               44 |             96 |         2.18 |
+|  pixelTick_BUFG                      | ball_inst/idx_reg[2][0]   |                                     |               41 |             96 |         2.34 |
+|  pixelTick_BUFG                      | ball_inst/idx_reg[3][0]   |                                     |               48 |             96 |         2.00 |
+|  pixelTick_BUFG                      | ball_inst/idx_reg[0]_0[0] |                                     |               52 |             96 |         1.85 |
+|  pixelTick_BUFG                      | ball_inst/idx_reg[1][0]   |                                     |               47 |             96 |         2.04 |
+|  pixelTick_BUFG                      | ball_inst/idx_reg[2]_0[0] |                                     |               37 |             96 |         2.59 |
+|  pixelTick_BUFG                      | ball_inst/idx_reg[0][0]   |                                     |               47 |             96 |         2.04 |
+|  pixelTick_BUFG                      | ball_inst/idx_reg[0]_1[0] |                                     |               43 |             96 |         2.23 |
+|  pixelTick_BUFG                      | ball_inst/idx_reg[3]_0[0] |                                     |               42 |             96 |         2.29 |
+|  pixelTick_BUFG                      | vga_isnt/finish           | ball_inst/ARST                      |              243 |            864 |         3.56 |
++--------------------------------------+---------------------------+-------------------------------------+------------------+----------------+--------------+
+
+
